@@ -1,15 +1,15 @@
 # [Westerado Wilderness (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2237006050)
 
-![Image](https://i.imgur.com/buuPQel.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of Soyuz, DanRatherman, and SpiderCamps mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=1613534100
 
-![Image](https://i.imgur.com/pufA0kM.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.imgur.com/Z4GOv8H.png)
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
-![Image](https://i.imgur.com/FDJGOjT.png)
+![Image](https://img.litet.net/FDJGOjT.png)
 
 **THIS MOD REQUIRES [WESTERADO](https://steamcommunity.com/sharedfiles/filedetails/?id=1613533435) TO WORK!**
 Westerado Wilderness aims to alter biomes to achieve a more western-themed feel to the game, whilst trying to maintain the balance of vanilla Rimworld.
@@ -27,7 +27,7 @@ Arid and Cold biomes are now more hostile to settlement!
 
 We're also planning on releasing future content updates!
 
-![Image](https://i.imgur.com/1pcYJRI.png)
+![Image](https://img.litet.net/1pcYJRI.png)
 
 Got any questions? Ask them in the [aptly named Suggestions Thread](https://steamcommunity.com/workshop/filedetails/discussion/1613533435/1744482417434703082/) and we'll answer them when we can. Got any suggestions? Feel free to post them in the comments, and we'll respond as to the suggestion's feasibility when we can.
 
@@ -67,7 +67,7 @@ Should be compatible with anything that Westerado (Core) is compatible with. Thi
 
 Have you found a compatibility issue? Please inform us in the comments and we'll try to patch it when we can! Make sure to include a list of mods you've used and any potential error messages.
 
-![Image](https://i.imgur.com/AoyjZj7.png)
+![Image](https://img.litet.net/AoyjZj7.png)
 
 Soyuz - XML, Artwork
 DanRatherman - Artwork
@@ -85,13 +85,13 @@ Inspired by:
 All original content (e.g. text, imagery, sounds) in this mod is licensed under the [CC-BY-SA 4.0 license](http://creativecommons.org/licenses/by-sa/4.0/).
 
 
-![Image](https://i.imgur.com/PwoNOj4.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
 -  See if the the error persists if you just have this mod and its requirements active.
 -  If not, try adding your other mods until it happens again.
--  Post your error-log using [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962) or the standalone [Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) and command Ctrl+F12
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
 -  For best support, please use the Discord-channel for error-reporting.
 -  Do not report errors by making a discussion-thread, I get no notification of that.
 -  If you have the solution for a problem, please post it to the GitHub repository.
@@ -99,4 +99,4 @@ All original content (e.g. text, imagery, sounds) in this mod is licensed under 
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/WesteradoWilderness?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2237006050) | tags:  plants
+[![Image](https://img.shields.io/github/v/release/emipa606/WesteradoWilderness?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2237006050) | plants

@@ -10,6 +10,7 @@
     <li>1.4</li>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>
@@ -22,26 +23,26 @@
   <loadAfter>
     <li>Mlie.Westerado</li>
   </loadAfter>
-  <description>[img]https://i.imgur.com/buuPQel.png[/img]
+  <description>[img]https://img.litet.net/logos/Info.png[/img]
 Update of Soyuz, DanRatherman, and SpiderCamps mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=1613534100
 
-[img]https://i.imgur.com/pufA0kM.png[/img]
+[img]https://img.litet.net/logos/Notice.png[/img]
 
 [table]
 	[tr]
-		[td][url=https://dsc.gg/mlie][img]https://i.imgur.com/zdzzBrc.png[/img][/url][/td]
-		[td][url=https://github.com/emipa606/WesteradoWilderness][img]https://i.imgur.com/kTkpTOE.png[/img][/url][/td]
+		[td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td]
+		[td][url=https://github.com/emipa606/WesteradoWilderness][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
     [/tr]
     [tr]
-        [td][img]https://i.imgur.com/WjDSfUn.png[/img][/td]
-        [td][img]https://i.imgur.com/Be8E2qJ.png[/img][/td]
+        [td][img]https://img.litet.net/logos/SafeToAdd.png[/img][/td]
+        [td][img]https://img.litet.net/logos/RemoveMayWork.png[/img][/td]
     [/tr]
 [/table]
 	
-[img]https://i.imgur.com/Z4GOv8H.png[/img]
+[img]https://img.litet.net/logos/OriginalDescription.png[/img]
 
-[img]https://i.imgur.com/FDJGOjT.png[/img]
+[img]https://img.litet.net/FDJGOjT.png[/img]
 [b]THIS MOD REQUIRES [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1613533435]WESTERADO[/url] TO WORK![/b]
 Westerado Wilderness aims to alter biomes to achieve a more western-themed feel to the game, whilst trying to maintain the balance of vanilla Rimworld.
 
@@ -57,7 +58,7 @@ Arid and Cold biomes are now more hostile to settlement!
 
 We're also planning on releasing future content updates!
 
-[img]https://i.imgur.com/1pcYJRI.png[/img]
+[img]https://img.litet.net/1pcYJRI.png[/img]
 Got any questions? Ask them in the [url=https://steamcommunity.com/workshop/filedetails/discussion/1613533435/1744482417434703082/]aptly named Suggestions Thread[/url] and we'll answer them when we can. Got any suggestions? Feel free to post them in the comments, and we'll respond as to the suggestion's feasibility when we can.
 
 [h1]Add-ons and Recommended Mods[/h1]
@@ -87,7 +88,7 @@ Should be compatible with anything that Westerado (Core) is compatible with. Thi
 
 Have you found a compatibility issue? Please inform us in the comments and we'll try to patch it when we can! Make sure to include a list of mods you've used and any potential error messages.
 
-[img]https://i.imgur.com/AoyjZj7.png[/img]
+[img]https://img.litet.net/AoyjZj7.png[/img]
 Soyuz - XML, Artwork
 DanRatherman - Artwork
 SpiderCamp - Artwork
@@ -103,17 +104,17 @@ Inspired by:
 All original content (e.g. text, imagery, sounds) in this mod is licensed under the [url=http://creativecommons.org/licenses/by-sa/4.0/]CC-BY-SA 4.0 license[/url].
 
 
-[img]https://i.imgur.com/PwoNOj4.png[/img]
+[img]https://img.litet.net/logos/ReportingIssues.png[/img]
 [list]
 [*] See if the the error persists if you just have this mod and its requirements active.
 [*] If not, try adding your other mods until it happens again.
-[*] Post your error-log using [url=https://steamcommunity.com/workshop/filedetails/?id=818773962]HugsLib[/url] or the standalone [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Uploader[/url] and command Ctrl+F12
+[*] Always post your log using the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Log Uploader[/url]
 [*] For best support, please use the Discord-channel for error-reporting.
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
 [/list] 
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2237006050][img]https://img.shields.io/github/v/release/emipa606/WesteradoWilderness?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  plants</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.0</modVersion>
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2237006050][img]https://img.shields.io/github/v/release/emipa606/WesteradoWilderness?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | plants</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>

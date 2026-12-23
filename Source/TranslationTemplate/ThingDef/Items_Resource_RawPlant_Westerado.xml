@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: chanterelle -->
+  <RawChanterelle.label>chanterelle</RawChanterelle.label>
+  <!-- EN: Raw protein-rich chanterelles, can be used as meat substitute. Nice to eat, even when raw. -->
+  <RawChanterelle.description>Raw protein-rich chanterelles, can be used as meat substitute. Nice to eat, even when raw.</RawChanterelle.description>
+  <!-- EN: proud mountain-shroom -->
+  <RawParasolMushroom.label>proud mountain-shroom</RawParasolMushroom.label>
+  <!-- EN: Raw protein-rich proud mountain-shroom, can be used as meat substitute. Nice to eat, even when raw. -->
+  <RawParasolMushroom.description>Raw protein-rich proud mountain-shroom, can be used as meat substitute. Nice to eat, even when raw.</RawParasolMushroom.description>
+</LanguageData>
